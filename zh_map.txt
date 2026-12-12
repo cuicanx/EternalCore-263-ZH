@@ -1,0 +1,8 @@
+com/eternalcode/core/feature/ping/ZHPingMessages=com/eternalcode/core/feature/ping/messages/ZHPingMessages
+com/eternalcode/core/feature/ping/PingMessages=com/eternalcode/core/feature/ping/messages/PingMessages
+com/eternalcode/core/feature/ping/ENPingMessages=com/eternalcode/core/feature/ping/messages/ENPingMessages
+com/eternalcode/core/feature/ping/PLPingMessages=com/eternalcode/core/feature/ping/messages/PLPingMessages
+com/eternalcode/core/feature/teleport/messages/ZHTeleportMessages=com/eternalcode/core/teleport/messages/ZHTeleportMessages
+com/eternalcode/core/feature/teleport/messages/TeleportMessages=com/eternalcode/core/teleport/messages/TeleportMessages
+com/eternalcode/core/feature/teleport/messages/ENTeleportMessages=com/eternalcode/core/teleport/messages/ENTeleportMessages
+com/eternalcode/core/feature/teleport/messages/PLTeleportMessages=com/eternalcode/core/teleport/messages/PLTeleportMessages
